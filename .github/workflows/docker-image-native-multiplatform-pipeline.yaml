@@ -18,7 +18,7 @@ on:
         description: 'GEMINI_CLI_VERSION'
         required: false
         type: string
-        default: 'v0.66.0'
+        default: 'v0.76.0-nightly.20261218.gd2cc59adf'
       CONTAINER_TAG:
         description: 'CONTAINER_TAG (text)'
         required: false
