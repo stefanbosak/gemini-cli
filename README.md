@@ -16,9 +16,9 @@
 <!-- VERSION_INFO_START -->
 | Component | Version |
 |-----------|---------|
-| **Google Gemini CLI** | [`0.76.0-nightly.20261230.g4b0312ccb`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb) |
+| **Google Gemini CLI** | [`0.76.0-nightly.20270101.g4b0312ccb`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb) |
 
-> 🔄 Last updated: 2026-12-31T01:27:09Z · [Build #223](https://github.com/stefanbosak/gemini-cli/actions/runs/52878131519)
+> 🔄 Last updated: 2027-01-01T03:31:12Z · [Build #224](https://github.com/stefanbosak/gemini-cli/actions/runs/53082219951)
 <!-- VERSION_INFO_END -->
 
 
